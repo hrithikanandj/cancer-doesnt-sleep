@@ -1,0 +1,6 @@
+data/
+*.csv
+*.db
+*.xml
+.DS_Store
+__pycache__/
